@@ -1,0 +1,14 @@
+Diabetes:
+Diabetes is a chronic disease where the body cannot regulate blood sugar properly.
+Common symptoms include frequent urination, excessive thirst, fatigue, and blurred vision.
+Treatment includes insulin therapy, diet control, and regular exercise.
+
+Asthma:
+Asthma is a respiratory condition where airways become inflamed and narrow.
+Symptoms include wheezing, coughing, chest tightness, and shortness of breath.
+Treatment includes inhalers, bronchodilators, and avoiding triggers.
+
+Hypertension:
+Hypertension is high blood pressure that increases the risk of heart disease.
+Symptoms may include headaches, dizziness, and nosebleeds.
+Treatment includes lifestyle changes and antihypertensive medication.
